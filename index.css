@@ -1,0 +1,143 @@
+@font-face {
+    src: url("timer-font.ttf");
+    font-family: timer;
+}
+
+body {
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 575px;
+    height: 420px;
+    background: #1B244A;
+}
+
+.sub-container {
+    display: flex;
+    justify-content: space-around;
+    width: 575px;
+    height: 420px;
+    background: #1B244A;
+}
+
+#home {
+    font-family: Verdana;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 35.89px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #FFFFFF;
+
+}
+
+#guest {
+    font-family: Verdana;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 40px;
+    line-height: 35.89px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #FFFFFF;
+
+}
+
+.display-div {
+    display: flex;
+    flex-direction: column;
+}
+
+.display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 155px;
+    height: 120px;
+    top: 125px;
+    left: 82px;
+    opacity: 1;
+    border-radius: 5px;
+    background: #080001;
+
+}
+
+#score-1 {
+    font-family: timer;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 90px;
+    line-height: 126.67px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #F94F6D;
+
+}
+
+#score-2 {
+    font-family: timer;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 90px;
+    line-height: 126.67px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #F94F6D;
+
+}
+
+.increment {
+    display: flex;
+    justify-content: space-between;
+    width: 155;
+    height: 45;
+    top: 271px;
+    left: 82px;
+    opacity: 1;
+    border-radius: 5px;
+
+}
+
+.btn {
+    margin-top: 26px;
+    width: 45;
+    height: 45;
+    top: 271px;
+    left: 82px;
+    opacity: 1;
+    border-radius: 5px;
+    border: 2px solid #9AABD8;
+    background: #1B244A;
+
+    color: #9AABD8;
+    font-family: timer;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 18px;
+    line-height: 27.81px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.btn:hover {
+    box-shadow: 0 0 5px gray;
+    text-shadow: 0px 0px 5px gray;
+}
+
+#restart-btn {
+    font-size: 20px;
+    background: #1B244A;
+    color: #9AABD8;
+    border: 2px solid #9AABD8;
+    margin: 50px auto;
+}
+
+#restart-btn:hover {
+    box-shadow: 0 0 5px gray;
+    text-shadow: 0px 0px 5px gray;
+}
